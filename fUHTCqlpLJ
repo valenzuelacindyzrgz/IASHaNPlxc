@@ -1,0 +1,22 @@
+import random
+
+# Generate a random string of length 10
+random_string = ''.join(random.choices('abcdefghijklmnopqrstuvwxyz', k=10)
+print(random_string)
+
+# Generate a random list of numbers
+random_numbers = [random.randint(1, 100) for _ in range(10)]
+print(random_numbers)
+
+# Shuffle a list
+my_list = [1, 2, 3, 4, 5]
+random.shuffle(my_list)
+print(my_list)
+
+# Create a dictionary with random keys and values
+my_dict = {random.randint(1, 10): random.random() for _ in range(5)}
+print(my_dict)
+
+# Generate a random boolean value
+random_boolean = random.choice([True, False])
+print(random_boolean)
